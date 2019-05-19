@@ -9,9 +9,7 @@ Esta documentación es para afrontar de nuevo este proyecto, teniendo en cuenta 
 
 [![Click to see the youtube video](https://github.com/profesoratecno/Proyecto-mano-robotica/blob/master/fotos/VideoMano.jpg)](https://drive.google.com/file/d/1bkjCiyH5blPmZSKJkiPQxaxP98WiJLwI/view?usp=sharing)
 
-https://youtu.be/XWEuQXl79wA
-
-Haz click en la imagen para ver el **vídeo en Youtube*
+Haz click en la imagen para ver el **vídeo**
 
 ## Diagrama de flujo
 
