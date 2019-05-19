@@ -9,8 +9,8 @@ Esta documentación es para afrontar de nuevo este proyecto, teniendo en cuenta 
 
 ## Diagrama de flujo
 
-<img src="https://github.com/profesoratecno/Proyecto-mano-robotica/blob/master/Codigo.jpg" width="800" align="center">
+<img src="https://github.com/profesoratecno/Proyecto-mano-robotica/blob/master/fotos/flujo.jpg" width="800" align="center">
 
 ## Códigos AppInventor y Arduino
 
-<img src="https://github.com/profesoratecno/Proyecto-mano-robotica/blob/master/fotos/flujo.jpg" width="800" align="center">
+<img src="https://github.com/profesoratecno/Proyecto-mano-robotica/blob/master/Codigo.jpg" width="800" align="center">
