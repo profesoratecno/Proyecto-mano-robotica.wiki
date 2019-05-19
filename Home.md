@@ -7,8 +7,8 @@ Esta documentación es para afrontar de nuevo este proyecto, teniendo en cuenta 
 
 <img src="https://github.com/profesoratecno/Proyecto-mano-robotica/blob/master/fotos/DSC07079.JPG" width="250" align="center">
 
+Cuando vemos el vídeo nos damos cuenta de los problemas de rigidez de las tuberías de los dedos.
 [![Click to see the youtube video](https://github.com/profesoratecno/Proyecto-mano-robotica/blob/master/fotos/VideoMano.jpg)](https://drive.google.com/file/d/1bkjCiyH5blPmZSKJkiPQxaxP98WiJLwI/view?usp=sharing)
-
 Haz click en la imagen para ver el **vídeo**
 
 ## Diagrama de flujo
